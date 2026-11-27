@@ -41,3 +41,5 @@ ai           Gemini · RAG · pgvector · LangChain
 ### links
 
 [𝕏](https://x.com/gurshaandult) · [linkedin](https://linkedin.com/in/gurshaan17) · [gurshaan.xyz](https://gurshaan.xyz) · [email](mailto:gurshaansinghd@gmail.com)
+
+#### open to intern and full time roles in backend/AI
